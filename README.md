@@ -6,7 +6,7 @@
 
 [下载完整插件](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.3/Soneo-ChatGPT-v1.1.3.zip) · [查看 Skill](plugins/soneo-projects/skills/import-markdown/SKILL.md) · [发行包与校验值](https://github.com/pmraymond/soneo-plugin/releases/latest)
 
-> **使用前请确认客户端支持插件和远程 MCP。** 如果 ChatGPT 提示「仅桌面应用可用」，请在桌面应用完成连接。手机端澄言可以收件，手机端 ChatGPT 能否调用工具以插件详情页为准。
+> **手机端限制（v1.1.3 实测）**　用 Chrome 上传后，iPhone 版 ChatGPT 能搜到「Soneo项目助手」并显示图标，但详情页标注「仅桌面应用可用」。手机上无法通过此插件完成授权或发起导入。在支持远程 MCP 的桌面客户端完成导入后，仍可用 iPhone 上的 Soneo（澄言）接收文件。[了解 ChatGPT 插件的平台限制](https://learn.chatgpt.com/docs/plugins)
 
 ## 安装完整插件
 
@@ -14,7 +14,9 @@
 
 1. 下载 Release 中的 `Soneo-ChatGPT-v1.1.3.zip`，保留压缩包。GitHub 的 Source code 压缩包包含整个仓库，不能作为插件上传。
 2. 前往 [ChatGPT 网页版插件页](https://chatgpt.com/plugins)，选择「添加 → 上传插件压缩包」。确认显示「Soneo项目助手」。入口取决于账号和工作区权限。
-3. 在支持该插件的客户端完成安装，按下方步骤授权。网页上传本身不会赋予文件访问权。
+3. 网页显示「使用桌面应用打开」时，转到桌面应用安装并按下方步骤授权。网页上传只会创建个人插件，不会授予项目访问权。
+
+更新已有副本时，在插件详情页选择「更多操作 → 编辑 → 更多操作 → 上传新版本」，上传新的完整插件 ZIP。更新后核对名称和版本号。
 
 ### Codex
 
