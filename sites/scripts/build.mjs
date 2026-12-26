@@ -1,0 +1,22 @@
+import {readFileSync,writeFileSync,mkdirSync} from "node:fs";
+import assert from "node:assert/strict";
+import {fileURLToPath} from "node:url";
+
+process.chdir(fileURLToPath(new URL("../",import.meta.url)));
+const config=JSON.parse(readFileSync(".openai/hosting.json","utf8"));
+assert.match(config.project_id??"",/^appgprj_[a-z0-9_-]+$/i,"先用 Sites 的 set-project-id.mjs 绑定自己的新站点");
+assert.deepEqual(config.capabilities,["mcp"]);
+assert.ok(Object.keys(config).every(k=>["project_id","capabilities"].includes(k)));
+const source=readFileSync("worker/index.mjs","utf8");
+const png=readFileSync("worker/icon.png");
+assert.equal(png.toString("ascii",1,4),"PNG");
+assert.equal(source.split("__SONEO_APP_ICON__").length,2);
+const output=source.replace("__SONEO_APP_ICON__",png.toString("base64"));
+const mod=await import("data:text/javascript;base64,"+Buffer.from(output).toString("base64"));
+assert.equal(typeof mod.default.fetch,"function");
+assert.equal(mod.tools.length,4);
+mkdirSync("dist/.openai",{recursive:true});
+mkdirSync("dist/server",{recursive:true});
+writeFileSync("dist/server/index.js",output);
+writeFileSync("dist/.openai/hosting.json",JSON.stringify(config,null,2)+"\n");
+console.log("Soneo personal Site ready · 4 MCP tools");

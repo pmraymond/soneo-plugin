@@ -6,9 +6,13 @@
 
 [下载完整插件](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.3/Soneo-ChatGPT-v1.1.3.zip) · [查看 Skill](plugins/soneo-projects/skills/import-markdown/SKILL.md) · [发行包与校验值](https://github.com/pmraymond/soneo-plugin/releases/latest)
 
-> **手机端限制（v1.1.3 实测）**　用 Chrome 上传后，iPhone 版 ChatGPT 能搜到「Soneo项目助手」并显示图标，但详情页标注「仅桌面应用可用」。手机上无法通过此插件完成授权或发起导入。在支持远程 MCP 的桌面客户端完成导入后，仍可用 iPhone 上的 Soneo（澄言）接收文件。[了解 ChatGPT 插件的平台限制](https://learn.chatgpt.com/docs/plugins)
+> **桌面 ZIP 的手机端限制（v1.1.3 实测）**　用 Chrome 上传后，iPhone 版 ChatGPT 能搜到「Soneo项目助手」并显示图标，但详情页标注「仅桌面应用可用」。手机上无法通过此插件完成授权或发起导入。在支持远程 MCP 的桌面客户端完成导入后，仍可用 iPhone 上的 Soneo（澄言）接收文件。[了解 ChatGPT 插件的平台限制](https://learn.chatgpt.com/docs/plugins)
 
-## 安装完整插件
+## 在自己的 ChatGPT Sites 部署云端插件（实验）
+
+手机端测试请使用 [个人云端模板和配对说明](sites/README.md)。每个人部署自己的私有站点，再登录 Soneo 确认授权。需要 Sites 和 MCP 插件创建权限。下方的桌面 ZIP 和独立 Skill 走另一条连接方式。
+
+## 安装桌面插件
 
 ### ChatGPT 个人插件
 
