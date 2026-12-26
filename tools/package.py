@@ -3,13 +3,14 @@ from hashlib import sha256
 from pathlib import Path
 import json
 import re
+from struct import unpack
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 
 root = Path(__file__).resolve().parents[1]
 plugin = root / 'plugins' / 'soneo-projects'
 dist = root / 'dist'
 skill = 'skills/import-markdown/SKILL.md'
-paths = ['plugin.json', 'mcp.json', skill, 'assets/icon.png']
+paths = ['plugin.json', 'mcp.json', skill, 'assets/icon.png', 'assets/logo.png']
 
 
 def require(ok, message):
@@ -29,6 +30,14 @@ marketplace = json.loads(read_file(root / '.agents/plugins/marketplace.json'))
 manifest = json.loads(files['plugin.json'])
 version = manifest['version']
 require(re.fullmatch(r'\d+\.\d+\.\d+', version), 'Invalid version')
+interface = manifest['extensions']['com.openai']['interface']
+for field in ('logo', 'logoDark', 'composerIcon', 'composerIconDark'):
+    ref = interface[field]
+    require(ref.startswith('./assets/'), f'Unexpected {field} path')
+    icon = files[ref[2:]]
+    require(icon.startswith(b'\x89PNG\r\n\x1a\n') and len(icon) <= 5 * 1024 * 1024, 'Invalid PNG')
+    width, height = unpack('>II', icon[16:24])
+    require(48 <= width == height <= 4096, 'Invalid icon size')
 entry, = marketplace['plugins']
 require(entry['name'] == manifest['name'] == plugin.name, 'Plugin name mismatch')
 require(entry['source'] == {'source': 'local', 'path': './plugins/' + plugin.name}, 'Unexpected plugin source')

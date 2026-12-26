@@ -1,8 +1,10 @@
+<img src="plugins/soneo-projects/assets/logo.png" alt="澄言" width="88" height="88">
+
 # 澄言项目助手 · Soneo
 
 在 ChatGPT 桌面端或 Codex 里查询已开放的澄言项目、新建项目、导入 Markdown。打开 iPhone 或 Mac 上的澄言即可接收文件。
 
-[下载完整插件](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.1/Soneo-ChatGPT-v1.1.1.zip) · [查看 Skill](plugins/soneo-projects/skills/import-markdown/SKILL.md) · [发行包与校验值](https://github.com/pmraymond/soneo-plugin/releases/latest)
+[下载完整插件](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.2/Soneo-ChatGPT-v1.1.2.zip) · [查看 Skill](plugins/soneo-projects/skills/import-markdown/SKILL.md) · [发行包与校验值](https://github.com/pmraymond/soneo-plugin/releases/latest)
 
 > **使用前请确认客户端支持插件和远程 MCP。** 如果 ChatGPT 提示「仅桌面应用可用」，请在桌面应用完成连接。手机端澄言可以收件，手机端 ChatGPT 能否调用工具以插件详情页为准。
 
@@ -10,7 +12,7 @@
 
 ### ChatGPT 个人插件
 
-1. 下载 Release 中的 `Soneo-ChatGPT-v1.1.1.zip`，保留压缩包。GitHub 的 Source code 压缩包包含整个仓库，不能作为插件上传。
+1. 下载 Release 中的 `Soneo-ChatGPT-v1.1.2.zip`，保留压缩包。GitHub 的 Source code 压缩包包含整个仓库，不能作为插件上传。
 2. 前往 [ChatGPT 网页版插件页](https://chatgpt.com/plugins)，选择「添加 → 上传插件压缩包」。确认显示「澄言项目助手」。入口取决于账号和工作区权限。
 3. 在支持该插件的客户端完成安装，按下方步骤授权。网页上传本身不会赋予文件访问权。
 
@@ -19,14 +21,14 @@
 在支持插件市场的 Codex CLI 中执行以下命令。安装后打开新会话。
 
 ```sh
-codex plugin marketplace add pmraymond/soneo-plugin --ref v1.1.1
+codex plugin marketplace add pmraymond/soneo-plugin --ref v1.1.2
 codex plugin add soneo-projects@soneo-plugins
 codex plugin list --marketplace soneo-plugins
 ```
 
 ### 仅安装 Skill
 
-已有澄言 MCP 连接时，可让 Codex 的 Skill Installer 安装 [import-markdown](https://github.com/pmraymond/soneo-plugin/tree/v1.1.1/plugins/soneo-projects/skills/import-markdown)。也可下载 [独立 Skill 压缩包](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.1/Soneo-Skill-v1.1.1.zip)，将文件解压到个人技能目录下的 `import-markdown/`。完整插件已包含同一份 Skill，无需重复安装。
+已有澄言 MCP 连接时，可让 Codex 的 Skill Installer 安装 [import-markdown](https://github.com/pmraymond/soneo-plugin/tree/v1.1.2/plugins/soneo-projects/skills/import-markdown)。也可下载 [独立 Skill 压缩包](https://github.com/pmraymond/soneo-plugin/releases/download/v1.1.2/Soneo-Skill-v1.1.2.zip)，将文件解压到个人技能目录下的 `import-markdown/`。完整插件已包含同一份 Skill，无需重复安装。
 
 独立 Skill 提供操作指引。实际查询和导入需要 [MCP 连接](plugins/soneo-projects/mcp.json) 和个人授权。
 
