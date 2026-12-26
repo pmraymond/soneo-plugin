@@ -10,9 +10,9 @@
 
 ## 在自己的 ChatGPT Sites 部署云端插件（实验）
 
-手机端测试请使用 [个人云端模板和配对说明](sites/README.md) 或 [下载云端模板](https://github.com/pmraymond/soneo-plugin/releases/download/sites-v1.0.0/Soneo-Sites-v1.0.0.zip)。每个人部署自己的私有站点，再登录 Soneo 确认授权。需要 Sites 和 MCP 插件创建权限。下方的桌面 ZIP 和独立 Skill 走另一条连接方式。
+手机端测试请使用 [个人云端模板和配对说明](sites/README.md) 或 [下载云端模板](https://github.com/pmraymond/soneo-plugin/releases/download/sites-v1.1.0/Soneo-Sites-v1.1.0.zip)。每个人部署自己的私有站点，再登录 Soneo 生成一次性配对码，把配对指令粘贴到自己 ChatGPT 的私人对话中。需要 Sites 和 MCP 插件创建权限。下方的桌面 ZIP 和独立 Skill 走另一条连接方式。
 
-在一个账号上从模板新建私有站点后，已用 iPhone 实测安装、授权前拒绝、获取配对码、Soneo 确认授权和授权后查询。ChatGPT 显示「已连接」仅表示插件已连上站点。配对后请重新查询，历史消息中的「等待授权」不会自动更新。其他独立账号的完整流程仍待验证。
+个人云端 v1.1.0 在 Soneo 生成配对码，原站点升级后已有授权保留。ChatGPT 显示「已连接」仅表示插件已连上站点。绑定后请查询开放项目来验证访问权限。新版已完成隔离环境的双账号测试，独立账号的 iPhone 实测仍待验证。
 
 ## 安装桌面插件
 

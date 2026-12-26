@@ -13,7 +13,7 @@ if json.loads((site / 'hosting.template.json').read_text()) != {'capabilities': 
     raise ValueError('Unexpected configuration')
 dist = root / 'dist'
 dist.mkdir(exist_ok=True)
-out = dist / 'Soneo-Sites-v1.0.0.zip'
+out = dist / 'Soneo-Sites-v1.1.0.zip'
 with ZipFile(out, 'w') as archive:
     for name in files:
         path = site / name
