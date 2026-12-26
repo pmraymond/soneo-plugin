@@ -1,6 +1,6 @@
 {
   "name": "soneo-plugins",
-  "interface": { "displayName": "澄言 · Soneo" },
+  "interface": { "displayName": "Soneo项目助手" },
   "plugins": [
     {
       "name": "soneo-projects",
